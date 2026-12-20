@@ -1,0 +1,462 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Alberto Herrero · CV</title>
+<meta name="claude:search" content="Currículum web personal de estilo oscuro con cristal en una sola página, bilingüe en español e inglés. Abre con nombre, rol actual y lo que la persona aporta; sigue una experiencia resumida con un botón para leer más de cada puesto, formación y una zona personal sobre su trayectoria y aficiones. Diseño luminoso en azul cielo y azul marino con acentos rosa, franjas verticales y una esfera degradada detrás de la foto.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;1,500;1,600;1,700&display=swap" rel="stylesheet">
+<style>:root{color-scheme:dark;--bg:#06141d;--ink:#E6F1F5;--soft:#9fc0cc;--mint:#7fd3c7;--pink:#FD6E88;--glass:rgba(255,255,255,.06);--glass2:rgba(255,255,255,.1);--line:rgba(255,255,255,.13);--ease:cubic-bezier(.22,1,.36,1);--ease-out:cubic-bezier(.23,1,.32,1)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:80px;interpolate-size:allow-keywords}
+body{margin:0;font-family:"Plus Jakarta Sans",system-ui,sans-serif;color:var(--ink);background:var(--bg);font-size:16px;line-height:1.6;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+.bg{position:fixed;inset:0;z-index:-1;background:radial-gradient(1100px 700px at 78% 8%,#14506a 0%,transparent 62%),radial-gradient(900px 640px at 6% 70%,#3a1530 0%,transparent 60%),radial-gradient(800px 600px at 90% 95%,#0f3b4f 0%,transparent 60%),var(--bg)}
+.wrap{max-width:1180px;margin:0 auto;padding:0 clamp(20px,4vw,40px)}
+html.en [data-l=es],html:not(.en) [data-l=en]{display:none}
+:focus-visible{outline:2px solid var(--pink);outline-offset:3px;border-radius:6px}
+.glass{background:var(--glass);border:1px solid var(--line);border-radius:22px;backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
+
+/* nav */
+nav{position:sticky;top:0;z-index:20;background:rgba(6,20,29,.55);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid rgba(255,255,255,.07)}
+nav .wrap{display:flex;align-items:center;gap:28px;min-height:64px}
+.mark{font-weight:800;font-size:20px;text-decoration:none;margin-right:auto}.mark b{color:var(--pink)}
+.links{display:flex;gap:24px}.links a{text-decoration:none;font-size:14.5px;color:var(--soft);transition:color .15s ease}
+@media(hover:hover) and (pointer:fine){.links a:hover{color:#fff}}
+.lang{display:flex;border:1px solid var(--line);border-radius:999px;overflow:hidden;background:var(--glass)}
+.lang button{font:600 13px "Plus Jakarta Sans",sans-serif;border:0;background:none;color:var(--soft);padding:0 13px;min-height:36px;cursor:pointer;transition:background-color .15s ease,color .15s ease,transform 100ms var(--ease-out)}
+.lang button[aria-pressed=true]{background:var(--pink);color:#06141d}
+.lang button:active{transform:scale(.94)}
+@media(max-width:760px){.links{display:none}}
+
+/* hero */
+.hero{padding-top:clamp(24px,4vw,48px);overflow:hidden}
+.hgrid{display:grid;grid-template-columns:1fr 1fr 320px;grid-template-areas:"intro ph give";align-items:end;position:relative;min-height:clamp(560px,78vh,720px)}
+.intro{grid-area:intro;position:relative;z-index:3;padding-bottom:64px}
+.pill{display:inline-block;border:1px solid var(--line);background:var(--glass);border-radius:999px;padding:7px 14px;font-size:13px;color:#bfe3ee;backdrop-filter:blur(10px)}
+h1{margin:22px 0 14px;font-size:clamp(56px,7.6vw,104px);line-height:.93;letter-spacing:-.045em;font-weight:300}
+h1 span,h1 b{display:block}
+h1 b{font-weight:800;background:linear-gradient(90deg,#fff 10%,var(--pink) 90%);-webkit-background-clip:text;background-clip:text;color:transparent;padding-bottom:.06em}
+.role{font-size:clamp(17px,1.6vw,20px);color:var(--soft)}
+.cta{display:flex;flex-wrap:wrap;align-items:center;gap:22px;margin-top:32px}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:50px;padding:0 24px;border-radius:999px;background:var(--pink);color:#06141d;font-weight:700;text-decoration:none;transition:transform 160ms var(--ease-out),box-shadow .2s var(--ease-out)}
+@media(hover:hover) and (pointer:fine){.btn:hover{transform:translateY(-2px);box-shadow:0 14px 34px -12px rgba(253,110,136,.7)}}
+.btn:active{transform:translateY(0) scale(.97);transition-duration:100ms}
+.ln{font-weight:600;color:var(--ink);text-decoration:none;box-shadow:inset 0 -2px var(--pink);padding-bottom:2px}
+.ph{grid-area:ph;position:relative;align-self:end;justify-self:center;width:min(560px,46vw);margin:0 -80px 0 -40px;z-index:1}
+.ph img{width:100%;-webkit-mask:linear-gradient(#000 74%,transparent 98%);mask:linear-gradient(#000 74%,transparent 98%)}
+.glow{position:absolute;left:8%;right:8%;top:14%;aspect-ratio:1;border-radius:50%;background:radial-gradient(circle,rgba(253,110,136,.45) 0%,rgba(42,125,160,.5) 45%,transparent 70%);filter:blur(56px);opacity:.4;z-index:-1}
+.give-wrap{grid-area:give;position:relative;z-index:3;align-self:center}
+.give{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:12px}
+.give li{background:rgba(255,255,255,.07);border:1px solid var(--line);border-radius:20px;padding:18px 20px;backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);font-size:14px;line-height:1.5;color:#b5ccd4;counter-increment:g}
+.give li::before{content:"0" counter(g);display:inline-block;font-size:11px;font-weight:700;letter-spacing:.12em;color:var(--mint);background:rgba(127,211,199,.12);border-radius:6px;padding:3px 8px;margin-bottom:10px}
+.give{counter-reset:g}
+.give strong{display:block;color:#fff;font-size:16.5px;line-height:1.3;margin-bottom:4px}
+.band{display:flex;flex-wrap:wrap;align-items:center;gap:8px;padding-top:28px;padding-bottom:8px}
+.band b{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--mint);margin-right:10px;font-weight:700}
+.band span{border:1px solid var(--line);background:var(--glass);border-radius:999px;padding:6px 13px;font-size:13.5px;color:#d3e6ec}
+
+@media(max-width:1020px){
+  .hgrid{grid-template-columns:1fr 1fr;grid-template-areas:"intro ph" "give give";min-height:0}
+  .give-wrap{padding:8px 0 0}.give{display:grid;grid-template-columns:repeat(3,1fr)}
+}
+@media(max-width:720px){
+  .hgrid{grid-template-columns:1fr;grid-template-areas:"intro" "ph" "give"}
+  .intro{padding-bottom:8px}.ph{width:min(420px,92vw);margin:0 auto}
+  .give{grid-template-columns:1fr}
+}
+
+/* sections */
+.sec{padding-block:clamp(64px,9vw,112px)}
+.kick{font-size:12.5px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--mint);margin-bottom:12px}
+h2{margin:0 0 clamp(28px,4vw,44px);font-size:clamp(32px,4.4vw,52px);line-height:1.05;letter-spacing:-.03em;font-weight:300}
+h2 .u{font-weight:800;color:#fff}
+h3{margin:0}
+
+/* experience */
+.jobs{display:flex;flex-direction:column;gap:16px}
+.job{display:grid;grid-template-columns:230px 1fr;gap:32px;padding:28px 30px;transition:border-color .3s ease,background-color .3s ease}
+.job.now{border-color:rgba(253,110,136,.75);box-shadow:0 0 0 1px rgba(253,110,136,.45),0 30px 70px -34px rgba(253,110,136,.7);background:linear-gradient(135deg,rgba(253,110,136,.1),rgba(255,255,255,.05) 45%)}
+.jside{display:flex;flex-direction:column;gap:18px}
+.jlogo{display:flex;align-items:center;gap:12px;min-height:40px}
+.jlogo .lc{height:26px;width:auto}.jlogo .ld{height:30px;width:auto}.jlogo .ls{height:30px;width:auto}.jlogo .lp{height:24px;width:auto}
+.jlogo .sep{width:1px;height:26px;background:var(--line)}
+.jlogo .lt{font-size:14px;font-weight:700;line-height:1.25;color:#d3e6ec}
+.meta{font-size:13.5px;color:var(--soft);line-height:1.5}.meta .d{display:block;font-weight:700;color:var(--mint);font-size:14px;margin-bottom:2px}
+.job.now .meta .d::after{content:"";display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--pink);margin-left:8px;vertical-align:middle;box-shadow:0 0 12px var(--pink)}
+.job h3{font-size:21px;line-height:1.25;letter-spacing:-.01em;color:#fff}
+.co{font-size:14px;color:var(--soft);margin:4px 0 10px}
+.sum{margin:0 0 6px;color:#c9dde3;max-width:68ch}
+details{margin-top:6px}
+summary{list-style:none;display:inline-flex;align-items:center;gap:10px;cursor:pointer;font-weight:600;font-size:14.5px;min-height:44px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";display:grid;place-items:center;width:24px;height:24px;border-radius:50%;background:var(--pink);color:#06141d;font-weight:800;transition:transform .2s var(--ease-out),scale 100ms var(--ease-out)}
+details[open] summary::after{transform:rotate(45deg)}
+summary:active::after{scale:.88}
+@media(hover:hover) and (pointer:fine){summary:hover span{box-shadow:inset 0 -2px var(--pink)}}
+details::details-content{block-size:0;overflow:hidden;opacity:0;transition:block-size .3s var(--ease-out),opacity .25s ease,content-visibility .3s allow-discrete}
+details[open]::details-content{block-size:auto;opacity:1}
+.more{padding:6px 0 4px}
+.more ul{margin:0 0 16px;padding-left:20px;color:#c9dde3}.more li{margin-bottom:6px}.more li::marker{color:var(--pink)}
+.learn{margin:0;padding:14px 16px;border-radius:14px;background:rgba(127,211,199,.08);border:1px solid rgba(127,211,199,.2);font-size:15px;color:#d3e6ec}
+.learn b{display:block;font-size:11.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--mint);margin-bottom:4px}
+@media(max-width:760px){.job{grid-template-columns:1fr;gap:16px;padding:22px}.jside{flex-direction:row;justify-content:space-between;align-items:flex-start;flex-wrap:wrap}}
+
+/* education */
+.edu{display:grid;grid-template-columns:1.6fr 1fr;gap:20px;align-items:start}
+.edu>div:first-child{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.row{background:var(--glass);border:1px solid var(--line);border-radius:20px;padding:22px 22px 24px;backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
+.row .y{font-size:13px;font-weight:700;color:var(--mint);margin-bottom:8px}
+.row b{display:block;font-size:17px;color:#fff;margin-bottom:4px}.row span{font-size:14.5px;color:var(--soft)}
+.sub{grid-column:1/-1;font-size:12.5px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--soft);margin:14px 0 0}
+.side{background:var(--glass);border:1px solid var(--line);border-radius:20px;padding:24px;backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
+.side h3{font-size:12.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--mint);margin-bottom:10px}
+.lv{display:flex;justify-content:space-between;gap:12px;padding:12px 0;border-top:1px solid var(--line);font-size:15px}.lv span:nth-of-type(n+3),.lv span[data-l]:last-child{color:var(--soft)}
+@media(max-width:860px){.edu{grid-template-columns:1fr}}
+@media(max-width:560px){.edu>div:first-child{grid-template-columns:1fr}}
+
+/* more about me */
+.story{display:grid;grid-template-columns:1fr 1.15fr;gap:20px;align-items:start}
+.path{list-style:none;margin:0;padding:26px 26px 10px 44px;position:relative;background:var(--glass);border:1px solid var(--line);border-radius:22px;backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
+.path::before{content:"";position:absolute;left:26px;top:34px;bottom:34px;width:2px;background:linear-gradient(var(--mint),var(--pink));opacity:.5}
+.path li{position:relative;padding:0 0 18px;font-size:14.5px;color:var(--soft)}
+.path li::before{content:"";position:absolute;left:-23px;top:7px;width:10px;height:10px;border-radius:50%;background:var(--bg);border:2px solid var(--mint)}
+.path li:last-child::before,.path li:nth-last-child(2)::before{border-color:var(--pink)}
+.path b{display:block;color:#fff;font-size:15.5px}
+.story>div{padding:8px 4px}
+.story p{margin:0 0 16px;font-size:17px;color:#c9dde3;max-width:62ch}
+.hob{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:28px}
+.hob>div{background:var(--glass);border:1px solid var(--line);border-radius:20px;padding:24px;backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);transition:transform .3s var(--ease-out),border-color .3s ease}
+@media(hover:hover) and (pointer:fine){.hob>div:hover{transform:translateY(-4px);border-color:rgba(253,110,136,.5)}}
+.hob h3{font-size:18px;color:#fff;margin-bottom:6px}.hob p{margin:0;font-size:15px;color:var(--soft)}
+@media(max-width:860px){.story{grid-template-columns:1fr}.hob{grid-template-columns:1fr}}
+
+/* contact */
+.ct{padding-bottom:clamp(64px,9vw,112px)}
+.ct .wrap>div,.ct .wrap{position:relative}
+.ct .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:24px}
+.ct .wrap::before{content:"";position:absolute;inset:0 clamp(20px,4vw,40px);z-index:-1;border-radius:28px;border:1px solid rgba(253,110,136,.4);background:linear-gradient(120deg,rgba(253,110,136,.16),rgba(20,80,106,.3));backdrop-filter:blur(14px)}
+.ct .wrap>div{padding:44px 0 44px 40px}.ct .btn{margin-right:40px}
+.ct h2{margin-bottom:8px}.ct p{margin:0;color:#c9dde3;max-width:52ch}
+@media(max-width:700px){.ct .wrap>div{padding:32px 24px 0}.ct .btn{margin:0 24px 32px;font-size:14px}}
+footer{border-top:1px solid rgba(255,255,255,.07);padding:22px 0;font-size:13px;color:var(--soft)}footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+
+/* motion */
+.js .rv{opacity:0;transform:translateY(20px);transition:opacity .7s var(--ease),transform .7s var(--ease)}
+.js .rv.in{opacity:1;transform:none}
+.js .pill,.js h1 span,.js h1 b,.js .role,.js .cta,.js .give li{opacity:0;transform:translateY(20px);animation:up .8s var(--ease) forwards}
+.js h1 span{animation-delay:.06s}.js h1 b{animation-delay:.14s}.js .role{animation-delay:.24s}.js .cta{animation-delay:.32s}
+.js .give li:nth-child(1){animation-delay:.42s}.js .give li:nth-child(2){animation-delay:.5s}.js .give li:nth-child(3){animation-delay:.58s}
+.js .ph img{opacity:0;transform:translateY(30px) scale(.98);animation:up 1s var(--ease) .15s forwards}
+.js .glow{opacity:0;animation:glowIn 1.4s var(--ease) .2s forwards,breathe 8s ease-in-out 1.6s infinite alternate}
+@keyframes up{to{opacity:1;transform:none}}
+@keyframes glowIn{to{opacity:.4}}
+@keyframes breathe{from{opacity:.4;transform:scale(1)}to{opacity:.32;transform:scale(1.04)}}
+@keyframes fade{from{opacity:0}to{opacity:1}}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation:none!important;transition-property:opacity,color,background-color,border-color,box-shadow!important;transition-duration:.2s!important}
+  .js .pill,.js h1 span,.js h1 b,.js .role,.js .cta,.js .give li,.js .ph img{transform:none!important;animation:fade .4s ease forwards!important}
+  .js .glow{opacity:.4;animation:none!important}
+  .js .rv{transform:none}
+}
+@media print{
+  body{background:#fff;color:#111}.bg,nav,.cta,summary,.glow{display:none!important}
+  .glass,.row,.side,.path,.hob>div,.give li{background:none!important;border-color:#ccc!important;backdrop-filter:none!important;color:#222}
+  h1 b,.job h3,.row b,.path b,.hob h3,.give strong,h2 .u{color:#111!important;-webkit-text-fill-color:#111}
+  .js .rv,.js *{opacity:1!important;transform:none!important;animation:none!important}
+  details::details-content{block-size:auto;opacity:1}
+}
+</style>
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+<div class="bg" aria-hidden="true"></div>
+<nav>
+  <div class="wrap">
+    <a class="mark" href="#top">AH<b>.</b></a>
+    <div class="links">
+      <a href="#experiencia"><span data-l="es">Experiencia</span><span data-l="en">Experience</span></a>
+      <a href="#formacion"><span data-l="es">Formación</span><span data-l="en">Education</span></a>
+      <a href="#personal"><span data-l="es">Más de mí</span><span data-l="en">More about me</span></a>
+      <a href="#contacto"><span data-l="es">Contacto</span><span data-l="en">Contact</span></a>
+    </div>
+    <div class="lang" role="group" aria-label="Idioma / Language">
+      <button id="b-es" type="button" aria-pressed="true">ES</button>
+      <button id="b-en" type="button" aria-pressed="false">EN</button>
+    </div>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="wrap hgrid">
+    <div class="intro">
+      <span class="pill">Madrid, ES</span>
+      <h1><span>Alberto</span><b>Herrero</b></h1>
+      <div class="role">Senior Digital Advisor · SAP Concur</div>
+      <div class="cta">
+        <a class="btn" href="https://www.linkedin.com/in/albertoherreromartin" target="_blank" rel="noopener"><span data-l="es">Ver perfil en LinkedIn</span><span data-l="en">View LinkedIn profile</span> →</a>
+        <a class="ln" href="#experiencia"><span data-l="es">Mi trayectoria</span><span data-l="en">My career</span></a>
+      </div>
+    </div>
+    <div class="ph"><div class="glow"></div><img src="foto.webp" alt="Alberto Herrero" width="900" height="898"></div>
+    <div class="give-wrap"><ul class="give" data-l="es">
+        <li><span><strong>Planes digitales para cada vendedor.</strong> Convierto los datos del pipeline en acciones concretas que aceleran los deals.</span></li>
+        <li><span><strong>Contenido que el comprador sí usa.</strong> Microsites, Digital Rooms y demos interactivas pensadas para cada oportunidad.</span></li>
+        <li><span><strong>IA aplicada al trabajo comercial.</strong> Produzco contenido y análisis en horas, sin perder el criterio de negocio.</span></li>
+      </ul>
+<ul class="give" data-l="en">
+        <li><span><strong>A digital plan for every seller.</strong> I turn pipeline data into concrete actions that speed up deals.</span></li>
+        <li><span><strong>Content buyers actually use.</strong> Microsites, Digital Rooms and interactive demos built for each opportunity.</span></li>
+        <li><span><strong>AI applied to sales work.</strong> I produce content and analysis in hours while keeping business judgement in the loop.</span></li>
+      </ul></div>
+  </div>
+  <div class="wrap band"><b data-l="es">Habilidades clave</b><b data-l="en">Core skills</b><span data-l="es">Transformación de ventas</span><span data-l="en">Sales transformation</span><span data-l="es">Preventa y demos</span><span data-l="en">Presales and demos</span><span data-l="es">Business cases y ROI</span><span data-l="en">Business cases and ROI</span><span data-l="es">Gestión de stakeholders</span><span data-l="en">Stakeholder management</span><span data-l="es">Contenido digital y vídeo</span><span data-l="en">Digital content and video</span><span data-l="es">Inteligencia artificial</span><span data-l="en">Artificial intelligence</span><span data-l="es">Gestión del cambio</span><span data-l="en">Change management</span><span data-l="es">Gestión de proyectos</span><span data-l="en">Project management</span></div>
+</header>
+
+<section class="sec" id="experiencia">
+  <div class="wrap">
+    <div class="rv kick"><span data-l="es">Experiencia</span><span data-l="en">Experience</span></div>
+    <h2 class="rv" data-l="es">Doce años entre <span class="u">ventas y finanzas</span></h2>
+    <h2 class="rv" data-l="en">Twelve years across <span class="u">sales and finance</span></h2>
+    <div class="jobs">
+<article class="job glass rv now"><div class="jside"><div class="jlogo"><img src="concur-blanco.svg" alt="SAP Concur" class="lc"><i class="sep"></i><img src="da-oscuro.svg" alt="Digital Advisory" class="ld"></div><div class="meta"><span class="d"><span data-l="es">2023 – hoy</span><span data-l="en">2023 – present</span></span>Madrid · <span data-l="es">Remoto</span><span data-l="en">Remote</span></div></div>
+      <div>
+        <h3>Senior Digital Advisor</h3>
+        <div class="co">SAP Concur</div>
+        <p class="sum" data-l="es">Llevo la estrategia de engagement digital del equipo de Digital Advisory en EMEA y LAC, desde el análisis del pipeline hasta la ejecución con cada account executive.</p>
+        <p class="sum" data-l="en">I run the digital engagement strategy for the Digital Advisory team across EMEA and LAC, from pipeline analysis to execution with each account executive.</p>
+        <details>
+          <summary><span data-l="es">Leer más</span><span data-l="en">Read more</span></summary>
+          <div class="more">
+            <ul data-l="es">
+              <li>Segmento las oportunidades según su madurez digital y preparo con cada vendedor un plan para sus cuentas.</li>
+              <li>Monto microsites a medida para los grandes deals, Digital Rooms con todo el material de la oportunidad y demos interactivas que se pueden escalar.</li>
+              <li>Integro Highspot, Consensus y TimeSites en la forma en que los vendedores trabajan con el comprador, en lugar de usarlas como plataformas sueltas.</li>
+              <li>Uso IA para producir contenido, analizar el pipeline y sacar insights de engagement.</li>
+              <li>Trabajo con los responsables regionales para alinear la estrategia digital con las prioridades de cada territorio.</li>
+            </ul>
+            <ul data-l="en">
+              <li>I segment opportunities by digital readiness and build a plan with each seller for their accounts.</li>
+              <li>I build custom microsites for large deals, Digital Rooms that bring all the deal content together, and interactive demos that scale.</li>
+              <li>I fit Highspot, Consensus and TimeSites into how sellers actually engage buyers, instead of running them as separate platforms.</li>
+              <li>I use AI to produce content, analyse pipeline and pull engagement insights.</li>
+              <li>I work with regional leaders to align digital strategy with each territory's priorities.</li>
+            </ul>
+            <p class="learn" data-l="es"><b>Lo que he aprendido</b>Una herramienta digital solo funciona si entra en la forma de vender de cada persona. Y la IA rinde de verdad cuando va acompañada de criterio humano.</p>
+            <p class="learn" data-l="en"><b>What I've learned</b>A digital tool only works when it fits the way each person sells. And AI really pays off when it comes with human judgement.</p>
+          </div>
+        </details>
+      </div>
+    </article>
+<article class="job glass rv"><div class="jside"><div class="jlogo"><img src="concur-blanco.svg" alt="SAP Concur" class="lc"></div><div class="meta"><span class="d">2019 – 2023</span>Madrid</div></div>
+      <div>
+        <h3 data-l="es">Senior Concur Solution Consultant · Preventa</h3><h3 data-l="en">Senior Concur Solution Consultant · Presales</h3>
+        <div class="co">SAP</div>
+        <p class="sum" data-l="es">Formé parte del equipo fundador que lanzó SAP Concur en España, cuando la marca era casi desconocida en el mercado.</p>
+        <p class="sum" data-l="en">I was part of the founding team that launched SAP Concur in Spain, when the brand was almost unknown in the market.</p>
+        <details>
+          <summary><span data-l="es">Leer más</span><span data-l="en">Read more</span></summary>
+          <div class="more">
+            <ul data-l="es">
+              <li>Como solution consultant de preventa hacía demos para empresas de la región, muchas del IBEX 35 y también compañías más pequeñas, y preparaba business cases con el ROI cuantificado para los comités de dirección.</li>
+              <li>Generé pipeline junto a ventas en un mercado donde había que explicar desde cero qué era Concur.</li>
+              <li>Formé a partners y resellers para que pudieran vender e implantar la solución por su cuenta.</li>
+              <li>Apoyé a marketing en eventos y en la localización de contenido.</li>
+            </ul>
+            <ul data-l="en">
+              <li>As a presales solution consultant I ran demos for companies across the region, many of them in the IBEX 35 and plenty of smaller ones too, and built business cases with quantified ROI for leadership teams.</li>
+              <li>Generated pipeline alongside sales in a market where Concur had to be explained from scratch.</li>
+              <li>Trained partners and resellers so they could sell and implement the solution on their own.</li>
+              <li>Supported marketing with events and content localisation.</li>
+            </ul>
+            <p class="learn" data-l="es"><b>Lo que he aprendido</b>Aquí vi el ciclo de venta completo, desde generar demanda hasta la validación técnica y el cierre. Es la base sobre la que luego di el salto a la estrategia digital.</p>
+            <p class="learn" data-l="en"><b>What I've learned</b>This is where I saw the full sales cycle, from demand generation to technical validation and close. It became the base for my move into digital strategy.</p>
+          </div>
+        </details>
+      </div>
+    </article>
+<article class="job glass rv"><div class="jside"><div class="jlogo"><img src="sap.svg" alt="SAP" class="ls"></div><div class="meta"><span class="d">2017 – 2019</span>Madrid · San Francisco</div></div>
+      <div>
+        <h3 data-l="es">Finance Solution Consultant · Preventa</h3><h3 data-l="en">Finance Solution Consultant · Presales</h3>
+        <div class="co">SAP</div>
+        <p class="sum" data-l="es">Preventa de S/4HANA Finance y Real Estate Management durante la primera ola de adopción de S/4HANA.</p>
+        <p class="sum" data-l="en">Presales for S/4HANA Finance and Real Estate Management during the early wave of S/4HANA adoption.</p>
+        <details>
+          <summary><span data-l="es">Leer más</span><span data-l="en">Read more</span></summary>
+          <div class="more">
+            <ul data-l="es">
+              <li>Preparé demos y pruebas de concepto para directores financieros, traduciendo requisitos regulatorios en funcionalidades del sistema.</li>
+              <li>Me especialicé en RE-FX, el módulo de Real Estate. La nueva norma IFRS 16 sobre arrendamientos disparó la demanda y ese módulo era la forma de cumplirla.</li>
+              <li>Acompañé a los account executives desde los talleres de descubrimiento hasta la validación técnica.</li>
+              <li>Empecé con la Presales Academy de SAP en San Francisco, de abril a octubre de 2017.</li>
+            </ul>
+            <ul data-l="en">
+              <li>Built demos and proofs of concept for CFOs, translating regulatory requirements into system capabilities.</li>
+              <li>I specialised in RE-FX, the Real Estate module. The new IFRS 16 lease standard drove strong demand, and that module was how companies complied with it.</li>
+              <li>Worked with account executives from discovery workshops through to technical validation.</li>
+              <li>Started with SAP's Presales Academy in San Francisco, from April to October 2017.</li>
+            </ul>
+            <p class="learn" data-l="es"><b>Lo que he aprendido</b>Me dio una base sólida de ERP y finanzas. Y me puso delante el reto que ha marcado mi carrera: hacer que una tecnología compleja resulte tangible para quien la compra.</p>
+            <p class="learn" data-l="en"><b>What I've learned</b>It gave me solid ERP and finance knowledge. It also showed me the challenge that has shaped my career: making complex technology feel tangible to the buyer.</p>
+          </div>
+        </details>
+      </div>
+    </article>
+<article class="job glass rv"><div class="jside"><div class="jlogo"><img src="pepsico-blanco.png" alt="PepsiCo" class="lp"></div><div class="meta"><span class="d">2014 – 2017</span>Barcelona</div></div>
+      <div>
+        <h3>IT Finance Business Analyst</h3>
+        <div class="co">PepsiCo</div>
+        <p class="sum" data-l="es">Lideré la implantación de SAP Concur en Francia, Italia, Rusia, Reino Unido y la sede central. Fue mi primer contacto con Concur, como cliente.</p>
+        <p class="sum" data-l="en">I led the SAP Concur rollout in France, Italy, Russia, the UK and HQ. It was my first contact with Concur, as a customer.</p>
+        <details>
+          <summary><span data-l="es">Leer más</span><span data-l="en">Read more</span></summary>
+          <div class="more">
+            <ul data-l="es">
+              <li>Llevé el proyecto de principio a fin, desde la toma de requisitos hasta el go-live, en cinco mercados con procesos y sistemas distintos.</li>
+              <li>Coordiné a Finanzas, RR. HH., IT y proveedores para integrar Concur con SuccessFactors, SAP ERP y las tarjetas corporativas.</li>
+              <li>Hice de puente entre IT y negocio: evaluaba herramientas nuevas y presentaba propuestas de mejora a dirección.</li>
+              <li>Monté informes de BI para que Finanzas pasara de controlar el gasto a mejorar los procesos.</li>
+            </ul>
+            <ul data-l="en">
+              <li>Ran the project end to end, from requirements to go-live, across five markets with different processes and systems.</li>
+              <li>Coordinated Finance, HR, IT and vendors to integrate Concur with SuccessFactors, SAP ERP and corporate cards.</li>
+              <li>Acted as the bridge between IT and the business, assessing new tools and presenting improvements to senior stakeholders.</li>
+              <li>Built BI reporting so Finance could move from tracking spend to improving processes.</li>
+            </ul>
+            <p class="learn" data-l="es"><b>Lo que he aprendido</b>Estar al otro lado de la mesa me enseñó lo que cuesta de verdad poner en marcha una herramienta en varios países, con su política interna incluida. Lo tengo presente cada vez que hablo con un cliente.</p>
+            <p class="learn" data-l="en"><b>What I've learned</b>Sitting on the buyer's side taught me what it really takes to land a tool across several countries, internal politics included. I keep it in mind every time I talk to a customer.</p>
+          </div>
+        </details>
+      </div>
+    </article>
+<article class="job glass rv"><div class="jside"><div class="jlogo"><span class="lt">Grupo Campus<br>Globalia</span></div><div class="meta"><span class="d">2009 – 2014</span>Bilbao · Madrid</div></div>
+      <div>
+        <h3 data-l="es">Primeros pasos</h3><h3 data-l="en">Early steps</h3>
+        <div class="co">Grupo Campus · Globalia</div>
+        <p class="sum" data-l="es">Empecé como desarrollador .NET en Bilbao y terminé la carrera con unas prácticas en cuentas a pagar con SAP en Globalia.</p>
+        <p class="sum" data-l="en">I started as a .NET developer in Bilbao and finished my degree with an SAP accounts payable internship at Globalia.</p>
+        <details>
+          <summary><span data-l="es">Leer más</span><span data-l="en">Read more</span></summary>
+          <div class="more">
+            <ul data-l="es">
+              <li><b>Grupo Campus (2009 – 2010):</b> aplicaciones web con C#, ASP.NET, SQL y JavaScript.</li>
+              <li><b>Globalia (2014):</b> SAP FI-AP en el equipo de Finance IT, con recepción y verificación de facturas, pagos y conciliaciones.</li>
+            </ul>
+            <ul data-l="en">
+              <li><b>Grupo Campus (2009 – 2010):</b> web applications with C#, ASP.NET, SQL and JavaScript.</li>
+              <li><b>Globalia (2014):</b> SAP FI-AP in the Finance IT team, covering invoice receipt and verification, payments and reconciliations.</li>
+            </ul>
+            <p class="learn" data-l="es"><b>Lo que he aprendido</b>Saber cómo se construye el software por dentro me sigue sirviendo hoy. Y Globalia fue mi primer contacto con SAP en un entorno real, el que me llevó a todo lo demás.</p>
+            <p class="learn" data-l="en"><b>What I've learned</b>Knowing how software is built from the inside still helps me today. And Globalia was my first hands-on contact with SAP, which led to everything else.</p>
+          </div>
+        </details>
+      </div>
+    </article>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="formacion">
+  <div class="wrap">
+    <div class="rv kick"><span data-l="es">Formación</span><span data-l="en">Education</span></div>
+    <h2 class="rv" data-l="es">Entre el <span class="u">negocio</span> y la tecnología</h2>
+    <h2 class="rv" data-l="en">Between <span class="u">business</span> and technology</h2>
+    <div class="edu">
+      <div>
+        <div class="rv row"><div class="y">2006 – 2011</div><div><b>Universidad de Deusto</b><span data-l="es">Ingeniería Técnica en Informática de Gestión</span><span data-l="en">Technical Engineering in Business Computing</span></div></div>
+        <div class="rv row"><div class="y">2010 – 2014</div><div><b>Universidad de Salamanca</b><span data-l="es">Grado en Gestión de Pequeñas y Medianas Empresas · Gestión Internacional de la Empresa</span><span data-l="en">Degree in SME Management · International Business Management</span></div></div>
+        <h3 class="rv sub" data-l="es">Otra formación</h3><h3 class="rv sub" data-l="en">Other education</h3>
+        <div class="rv row"><div class="y">2012 – 2013</div><div><b>University of Galway</b><span data-l="es">Erasmus en Business: negocio internacional, e-business y marketing</span><span data-l="en">Erasmus in Business: international business, e-business and marketing</span></div></div>
+        <div class="rv row"><div class="y">2014</div><div><b>EOI Business School</b><span data-l="es">Programa de iniciativa emprendedora</span><span data-l="en">Entrepreneurship programme</span></div></div>
+      </div>
+      <div>
+        <div class="rv side">
+          <h3 data-l="es">Idiomas</h3><h3 data-l="en">Languages</h3>
+          <div class="lv"><span data-l="es">Español</span><span data-l="en">Spanish</span><span data-l="es">Nativo</span><span data-l="en">Native</span></div>
+          <div class="lv"><span data-l="es">Inglés</span><span data-l="en">English</span><span data-l="es">Profesional completo</span><span data-l="en">Full professional</span></div>
+        </div>
+      </div>
+    
+  </div>
+</section>
+
+<section class="sec" id="personal">
+  <div class="wrap">
+    <div class="rv kick"><span data-l="es">Más de mí</span><span data-l="en">More about me</span></div>
+    <h2 class="rv"><span data-l="es">Cómo he llegado <span class="u">hasta aquí</span></span><span data-l="en">How I got <span class="u">here</span></span></h2>
+    <div class="rv story">
+      <ol class="path">
+        <li data-l="es"><b>Un pueblo de Vizcaya</b>Ahí empieza todo.</li>
+        <li data-l="en"><b>A village in Biscay</b>That's where it all starts.</li>
+        <li data-l="es"><b>Bilbao, informática</b>Estudié Ingeniería Técnica en Informática de Gestión en Deusto y empecé a trabajar programando.</li>
+        <li data-l="en"><b>Bilbao, IT</b>I studied Technical Engineering in Business Computing at Deusto and started out writing code.</li>
+        <li data-l="es"><b>Salamanca y Galway</b>Me di cuenta de que lo mío era el cruce entre tecnología y negocio, y estudié Administración de Empresas, con un Erasmus en Irlanda.</li>
+        <li data-l="en"><b>Salamanca and Galway</b>I realised my place was where technology meets business, so I studied Business Administration, with an Erasmus year in Ireland.</li>
+        <li data-l="es"><b>PepsiCo, como cliente</b>Implanté Concur desde dentro de una multinacional.</li>
+        <li data-l="en"><b>PepsiCo, as a customer</b>I rolled out Concur from inside a multinational.</li>
+        <li data-l="es"><b>SAP, preventa</b>Grandes empresas en España, Portugal e Israel.</li>
+        <li data-l="es"><b>Digital Advisory</b>Estrategia digital de ventas para EMEA y LAC.</li>
+        <li data-l="en"><b>SAP, presales</b>Large companies in Spain, Portugal and Israel.</li>
+        <li data-l="en"><b>Digital Advisory</b>Digital sales strategy for EMEA and LAC.</li>
+      </ol>
+      <div>
+        <p data-l="es">Soy de un pueblo de Vizcaya. Empecé estudiando informática y, al terminar, vi que lo que más me gustaba era el punto donde la tecnología se cruza con el negocio. Así que después estudié Administración de Empresas.</p>
+        <p data-l="en">I come from a village in Biscay. I started by studying IT, and when I finished I saw that what I enjoyed most was the point where technology meets business. So I went on to study Business Administration.</p>
+        <p data-l="es">En PepsiCo implanté SAP Concur en cinco países y entendí lo difícil que es que una herramienta acabe funcionando de verdad en una organización. Eso me llevó a SAP, a preventa, donde he visitado muchas grandes empresas, sobre todo en España, pero también en Portugal e Israel.</p>
+        <p data-l="en">At PepsiCo I rolled out SAP Concur in five countries and learned how hard it is for a tool to really work inside an organisation. That took me to SAP, into presales, where I've visited many large companies, mostly in Spain but also in Portugal and Israel.</p>
+        <p data-l="es">Hoy estoy en Digital Advisory y me sigue moviendo lo mismo que al principio: que algo complejo se entienda rápido y que la gente lo quiera usar.</p>
+        <p data-l="en">Today I'm in Digital Advisory, and what drives me is still the same: making something complex easy to grasp, so people actually want to use it.</p>
+      </div>
+    </div>
+    
+    <div class="rv hob">
+      <div><h3>Surf</h3><p data-l="es">Siempre que puedo me escapo al Cantábrico a coger olas.</p><p data-l="en">Whenever I can, I head to the Cantabrian coast to catch waves.</p></div>
+      <div><h3 data-l="es">Entrenar</h3><h3 data-l="en">Training</h3><p data-l="es">Entrenar es mi forma de desconectar y de mantener la energía para todo lo demás.</p><p data-l="en">Training is how I switch off and keep my energy up for everything else.</p></div>
+      <div><h3 data-l="es">Trastear con tecnología</h3><h3 data-l="en">Tinkering with tech</h3><p data-l="es">Teles, equipos de sonido, herramientas de IA nuevas… Y ver una buena película en una sala de cine que esté a la altura.</p><p data-l="en">TVs, sound systems, new AI tools… And watching a good film in a cinema that does it justice.</p></div>
+</div>
+  
+  </div>
+</section>
+
+<section class="ct" id="contacto">
+  <div class="wrap">
+    <div>
+      <h2 data-l="es">Hablemos</h2><h2 data-l="en">Let's talk</h2>
+      <p data-l="es">Si te interesa la estrategia digital de ventas o cómo usar la IA en equipos comerciales, escríbeme por LinkedIn.</p>
+      <p data-l="en">If you're into digital sales strategy or using AI in sales teams, drop me a message on LinkedIn.</p>
+    </div>
+    <a class="btn" href="https://www.linkedin.com/in/albertoherreromartin" target="_blank" rel="noopener">linkedin.com/in/albertoherreromartin →</a>
+  </div>
+</section>
+<footer><div class="wrap"><span>© 2026 Alberto Herrero</span><span>Madrid, España</span></div></footer>
+<script>
+{
+  const root=document.documentElement;
+  const set=l=>{
+    root.classList.toggle('en',l==='en');
+    root.lang=l;
+    document.getElementById('b-es').setAttribute('aria-pressed',l==='es');
+    document.getElementById('b-en').setAttribute('aria-pressed',l==='en');
+    try{localStorage.setItem('cv-lang',l)}catch(e){}
+  };
+  let saved=null;
+  try{saved=localStorage.getItem('cv-lang')}catch(e){}
+  set(saved||(/^es/i.test(navigator.language||'es')?'es':'en'));
+  document.getElementById('b-es').addEventListener('click',()=>set('es'));
+  document.getElementById('b-en').addEventListener('click',()=>set('en'));
+  addEventListener('beforeprint',()=>document.querySelectorAll('details').forEach(d=>d.open=true));
+}
+</script>
+<script>
+{
+  const R=matchMedia('(prefers-reduced-motion: reduce)').matches,els=document.querySelectorAll('.rv');
+  if(R||!('IntersectionObserver' in window)){els.forEach(e=>e.classList.add('in'))}
+  else{const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{rootMargin:'0px 0px -8% 0px'});els.forEach(e=>io.observe(e))}
+}
+</script>
+</body>
+</html>
